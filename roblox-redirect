@@ -1,0 +1,19 @@
+https://www.roblox.com/share?code=df043468b45e8149ac626fd4ff63a9a3&type=Server<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>99 Nights in the Forest</title>
+
+  <!-- Open Graph для Discord превью -->
+  <meta property="og:title" content="99 Nights in the Forest">
+  <meta property="og:description" content="Join Private Server and survive the night...">
+  <meta property="og:image" content="https://тут_ссылка_на_твою_картинку.jpg">
+  <meta property="og:url" content="https://roblox.com"> 
+
+  <!-- Редирект сразу в твою приватку -->
+  <meta http-equiv="refresh" content="0; URL='https://www.roblox.com/share?code=ТВОЙ_КОД&type=Servers'" />
+</head>
+<body>
+  <p>Redirecting to Roblox...</p>
+</body>
+</html>
